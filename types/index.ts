@@ -41,3 +41,38 @@ export interface SiteConfig {
     linkedin: string;
   };
 }
+
+export interface Education {
+  id: number;
+  institution: string;
+  degree: string;
+  specialization?: string;
+  period?: string;
+  description?: string;
+  achievements?: string[];
+}
+
+export interface Certification {
+  id: number;
+  name: string;
+  issuer: string;
+  credentialId?: string;
+  issueDate?: string;
+  expirationDate?: string;
+  image?: string;
+  file?: string;
+  verificationUrl?: string;
+}
+
+export interface Achievement {
+  id: number;
+  title: string;
+  organization: string;
+  year: string;
+  description?: string;
+}
+
+export interface Resume {
+  file: string;
+  lastUpdated?: string;
+}
