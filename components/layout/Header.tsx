@@ -44,7 +44,9 @@ export default function Header() {
           className={`absolute left-0 right-0 top-full flex-col border-b border-border bg-background px-4 pb-4 md:static md:flex md:flex-row md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0 ${isOpen ? "flex" : "hidden md:flex"}`}
         >
           {navLinks.map((link) => {
-            const isActive = pathname === link.href;
+            const isActive =
+              pathname === link.href ||
+              (link.href !== "/" && pathname.startsWith(`${link.href}/`));
 
             return (
               <Link

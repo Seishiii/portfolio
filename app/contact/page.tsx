@@ -27,12 +27,12 @@ export default function ContactPage() {
         </p>
 
         <h1 className="mb-5 text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
-          Let's Connect<span className="text-accent">.</span>
+          Let&apos;s Connect<span className="text-accent">.</span>
         </h1>
 
         <p className="text-base leading-relaxed text-muted sm:text-lg">
           Have a project in mind, an opportunity, or simply want to connect?
-          Feel free to send me a message. I'd be happy to hear from you!
+          Feel free to send me a message. I&apos;d be happy to hear from you!
         </p>
       </div>
 
@@ -119,8 +119,8 @@ export default function ContactPage() {
             </div>
 
             <p className="text-sm leading-relaxed text-muted">
-              I'm interested in connecting with people, exploring development
-              opportunities, and working on meaningful projects.
+              I&apos;m interested in connecting with people, exploring
+              development opportunities, and working on meaningful projects.
             </p>
           </div>
         </section>
@@ -135,7 +135,7 @@ export default function ContactPage() {
             <h2 className="text-2xl font-bold sm:text-3xl">Get in Touch</h2>
 
             <p className="mt-3 text-sm text-muted">
-              Fill out the form below and I'll get back to you as soon as
+              Fill out the form below and I&apos;ll get back to you as soon as
               possible.
             </p>
           </div>

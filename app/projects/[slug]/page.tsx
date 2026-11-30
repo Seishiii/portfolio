@@ -47,15 +47,17 @@ async function ProjectContent({ params }: ProjectPageProps) {
 
 export default function ProjectPage({ params }: ProjectPageProps) {
   return (
-    <Suspense
-      fallback={
-        <div className="site-container py-20">
-          <div className="h-8 w-48 animate-pulse rounded bg-surface" />
-          <div className="mt-8 h-64 animate-pulse rounded-xl bg-surface" />
-        </div>
-      }
-    >
-      <ProjectContent params={params} />
-    </Suspense>
+    <main>
+      <Suspense
+        fallback={
+          <div className="site-container py-20">
+            <div className="h-8 w-48 animate-pulse rounded bg-surface" />
+            <div className="mt-8 h-64 animate-pulse rounded-xl bg-surface" />
+          </div>
+        }
+      >
+        <ProjectContent params={params} />
+      </Suspense>
+    </main>
   );
 }

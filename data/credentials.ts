@@ -10,7 +10,7 @@ export const education: Education[] = [
       "Completed a degree focused on information technology, software development, and web and mobile application development.",
     period: "2022 - 2026",
     achievements: [
-      "Graduated with latin honor Magna Cum Laude, achieving a high GWA and demonstrating excellence in coursework.",
+      "Graduated Magna Cum Laude, achieving a high GWA and demonstrating excellence in coursework.",
       "Ranked among the top students in the program, showcasing strong academic performance.",
       "Actively participated in IT-related competitions and events, gaining practical experience and recognition.",
     ],

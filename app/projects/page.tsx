@@ -12,7 +12,7 @@ export default function ProjectsPage() {
   const technologies = getAllTechnologies();
 
   return (
-    <section className="site-container py-16 sm:py-20 md:py-24">
+    <main className="site-container py-16 sm:py-20 md:py-24">
       {/* Page Header */}
       <div className="mb-12 max-w-2xl">
         <p className="mb-3 text-xs font-bold tracking-[2px] text-accent">
@@ -24,13 +24,14 @@ export default function ProjectsPage() {
         </h1>
 
         <p className="text-base leading-relaxed text-muted sm:text-lg">
-          A collection of applications and projects I've developed, exploring
-          different technologies and solving various problems through code.
+          A collection of applications and projects I&apos;ve developed,
+          exploring different technologies and solving various problems through
+          code.
         </p>
       </div>
 
       {/* Project Explorer */}
       <ProjectsExplorer projects={projects} technologies={technologies} />
-    </section>
+    </main>
   );
 }
