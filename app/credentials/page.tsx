@@ -20,7 +20,7 @@ const sections = [
 
 export default function CredentialsPage() {
   return (
-    <main className="site-container py-16 sm:py-20 md:py-24">
+    <section className="site-container py-16 sm:py-20 md:py-24">
       {/* Page Introduction */}
       <div className="mb-12 max-w-2xl">
         <p className="mb-3 text-xs font-bold tracking-[2px] text-accent">
@@ -60,6 +60,6 @@ export default function CredentialsPage() {
         <AchievementsSection />
         <ResumeSection />
       </div>
-    </main>
+    </section>
   );
 }

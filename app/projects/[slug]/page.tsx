@@ -47,7 +47,7 @@ async function ProjectContent({ params }: ProjectPageProps) {
 
 export default function ProjectPage({ params }: ProjectPageProps) {
   return (
-    <main>
+    <section>
       <Suspense
         fallback={
           <div className="site-container py-20">
@@ -58,6 +58,6 @@ export default function ProjectPage({ params }: ProjectPageProps) {
       >
         <ProjectContent params={params} />
       </Suspense>
-    </main>
+    </section>
   );
 }
