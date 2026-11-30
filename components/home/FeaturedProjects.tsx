@@ -17,7 +17,7 @@ export default function FeaturedProjects() {
         </h2>
 
         <p className="max-w-[650px] text-muted">
-          A selection of projects I've worked on.
+          A selection of projects I&apos;ve worked on.
         </p>
       </div>
 

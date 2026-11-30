@@ -9,19 +9,19 @@ export default function ContactCTA() {
         </p>
 
         <h2 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
-          Let's Build Something Together.
+          Let&apos;s Build Something Together.
         </h2>
 
         <p className="mx-auto mb-8 max-w-[600px] text-sm leading-relaxed text-muted sm:text-base">
-          I'm always open to discussing new opportunities, interesting projects,
-          and potential collaborations.
+          I&apos;m always open to discussing new opportunities, interesting
+          projects, and potential collaborations.
         </p>
 
         <Link
           href="/contact"
           className="button button-primary w-full sm:w-auto"
         >
-          Let's Talk
+          Let&apos;s Talk
         </Link>
       </div>
     </section>

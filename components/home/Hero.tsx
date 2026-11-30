@@ -6,7 +6,7 @@ export default function Hero() {
     <section className="site-container flex min-h-[540px] items-center py-20 sm:min-h-[620px] sm:py-24">
       <div className="max-w-[760px]">
         <p className="mb-4 text-sm font-semibold text-accent sm:text-base">
-          Hello, I'm {siteConfig.name}.
+          Hello, I&apos;m {siteConfig.name}.
         </p>
 
         <h1 className="mb-6 text-4xl leading-tight font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">

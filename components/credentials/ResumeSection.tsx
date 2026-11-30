@@ -53,11 +53,39 @@ export default function ResumeSection() {
 
         {/* PDF Preview */}
         <div className="bg-white">
-          <iframe
-            src={`${resume.file}#toolbar=0&navpanes=0`}
-            title="Resume Preview"
-            className="h-[600px] w-full sm:h-[800px]"
-          />
+          {/* Desktop PDF Preview */}
+          <div className="hidden sm:block">
+            <iframe
+              src={`${resume.file}#toolbar=0&navpanes=0`}
+              title="Resume PDF Preview"
+              className="h-[800px] w-full"
+            />
+          </div>
+
+          {/* Mobile PDF Fallback */}
+          <div className="flex flex-col items-center gap-4 p-8 text-center sm:hidden">
+            <div className="flex size-16 items-center justify-center rounded-xl bg-surface text-accent">
+              <span className="text-3xl">PDF</span>
+            </div>
+
+            <div>
+              <h4 className="font-bold text-gray-900">Resume Preview</h4>
+
+              <p className="mt-2 text-sm leading-relaxed text-gray-600">
+                PDF previews may not be supported on your device. Open the
+                document in your browser or download a copy to view my resume.
+              </p>
+            </div>
+
+            <a
+              href={resume.file}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="button button-primary w-full"
+            >
+              Open Resume PDF ↗
+            </a>
+          </div>
         </div>
       </div>
     </section>
