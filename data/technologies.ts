@@ -4,6 +4,7 @@ import {
   SiJavascript,
   SiTypescript,
   SiPhp,
+  SiPython,
   SiCplusplus,
   SiReact,
   SiNextdotjs,
@@ -12,11 +13,12 @@ import {
   SiNodedotjs,
   SiTailwindcss,
   SiMysql,
+  SiPostgresql,
   SiGit,
 } from "react-icons/si";
 
 import { FaJava } from "react-icons/fa";
-import { TbBrandCSharp } from "react-icons/tb";
+import { TbBrandCSharp, TbBrandKotlin } from "react-icons/tb";
 
 interface Technology {
   name: string;
@@ -37,6 +39,10 @@ export const technologies: Technology[] = [
     icon: SiPhp,
   },
   {
+    name: "Python",
+    icon: SiPython,
+  },
+  {
     name: "Java",
     icon: FaJava,
   },
@@ -47,6 +53,10 @@ export const technologies: Technology[] = [
   {
     name: "C#",
     icon: TbBrandCSharp,
+  },
+  {
+    name: "Kotlin",
+    icon: TbBrandKotlin,
   },
   {
     name: "React",
@@ -75,6 +85,10 @@ export const technologies: Technology[] = [
   {
     name: "MySQL",
     icon: SiMysql,
+  },
+  {
+    name: "PostgreSQL",
+    icon: SiPostgresql,
   },
   {
     name: "Git",

@@ -1,4 +1,4 @@
-import type { Project, SiteConfig } from "@/types";
+import type { SiteConfig } from "@/types";
 
 export const siteConfig: SiteConfig = {
   name: "Kent Clark Ogawa",
@@ -23,68 +23,3 @@ export const siteConfig: SiteConfig = {
     linkedin: "https://www.linkedin.com/in/kent-clark-ogawa-4483ba390/",
   },
 };
-
-export const technologies = [
-  "JavaScript",
-  "TypeScript",
-  "PHP",
-  "Java",
-  "C++",
-  "C#",
-  "React",
-  "Next.js",
-  "Vue.js",
-  "Laravel",
-  "Node.js",
-  "Tailwind CSS",
-  "MySQL",
-  "Git",
-];
-
-export const featuredProjects: Project[] = [
-  {
-    id: 1,
-    title: "Pal-Puter",
-    description:
-      "A gamified programming learning application designed to make learning programming more engaging.",
-    technologies: ["Next.js", "React", "TypeScript"],
-    image: "/images/projects/pal-puter.png",
-    href: "/projects",
-  },
-  {
-    id: 2,
-    title: "Pal-Puter",
-    description:
-      "A gamified programming learning application designed to make learning programming more engaging.",
-    technologies: ["Next.js", "React", "TypeScript"],
-    image: "/images/projects/pal-puter.png",
-    href: "/projects",
-  },
-  {
-    id: 3,
-    title: "Pal-Puter",
-    description:
-      "A gamified programming learning application designed to make learning programming more engaging.",
-    technologies: ["Next.js", "React", "TypeScript"],
-    image: "/images/projects/pal-puter.png",
-    href: "/projects",
-  },
-  {
-    id: 4,
-    title: "Pal-Puter",
-    description:
-      "A gamified programming learning application designed to make learning programming more engaging.",
-    technologies: ["Next.js", "React", "TypeScript"],
-    image: "/images/projects/pal-puter.png",
-    href: "/projects",
-  },
-  {
-    id: 5,
-    title: "Pal-Puter",
-    description:
-      "A gamified programming learning application designed to make learning programming more engaging.",
-    technologies: ["Next.js", "React", "TypeScript"],
-    image: "/images/projects/pal-puter.png",
-    href: "/projects",
-  },
-];
