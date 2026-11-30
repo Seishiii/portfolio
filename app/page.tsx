@@ -6,12 +6,12 @@ import ContactCTA from "@/components/home/ContactCTA";
 
 export default function Home() {
   return (
-    <main>
+    <>
       <Hero />
       <About />
       <TechStack />
       <FeaturedProjects />
       <ContactCTA />
-    </main>
+    </>
   );
 }

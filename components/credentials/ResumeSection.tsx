@@ -31,7 +31,7 @@ export default function ResumeSection() {
             )}
           </div>
 
-          <div className="flex flex-wrap gap-3">
+          <div className="flex flex-col gap-3 sm:flex-wrap">
             <a
               href={resume.file}
               target="_blank"

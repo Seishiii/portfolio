@@ -78,7 +78,7 @@ export default function CertificationsSection() {
               )}
 
               {(certification.file || certification.verificationUrl) && (
-                <div className="mt-5 flex flex-wrap gap-3 border-t border-border pt-5">
+                <div className="mt-5 flex flex-col gap-3 border-t border-border pt-5 sm:flex-row">
                   {certification.file && (
                     <a
                       href={certification.file}
