@@ -97,5 +97,5 @@ export const achievements: Achievement[] = [
 
 export const resume: Resume = {
   file: "/credentials/resume/Resume.pdf",
-  lastUpdated: "Nov 08, 2026",
+  lastUpdated: "Dec 03, 2026",
 };
